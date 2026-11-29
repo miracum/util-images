@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.1](https://github.com/miracum/util-images/compare/coder-base-v2.4.0...coder-base-v2.4.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **coder-base:** upgrade OpenCode CLI to v2 ([#647](https://github.com/miracum/util-images/issues/647)) ([d78f858](https://github.com/miracum/util-images/commit/d78f858fd466b181444c63b384d5bfa1bf850077))
+
 ## [2.4.0](https://github.com/miracum/util-images/compare/coder-base-v2.3.0...coder-base-v2.4.0) (2026-11-27)
 
 
