@@ -73,6 +73,18 @@ EOF
 COPY --from=docker.io/rancher/kubectl:v1.36.2@sha256:06c7a7a9772737494ae1e0c3af90f1b5385630c147e47c1c7cea92f4bed55fbe /bin/kubectl /usr/local/bin/kubectl
 RUN kubectl version --client
 
+# kubectl oidc-login (kubelogin)
+# renovate: datasource=github-releases depName=int128/kubelogin
+ARG KUBELOGIN_VERSION=1.36.4
+ENV KUBELOGIN_URL=https://github.com/int128/kubelogin/releases/download/v${KUBELOGIN_VERSION}/kubelogin_linux_amd64.zip
+RUN <<EOF
+curl -fLSs "$KUBELOGIN_URL" -o /tmp/kubelogin.zip
+unzip -q /tmp/kubelogin.zip kubelogin -d /usr/local/bin
+mv /usr/local/bin/kubelogin /usr/local/bin/kubectl-oidc_login
+rm /tmp/kubelogin.zip
+kubectl oidc-login --version
+EOF
+
 # Helm
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=4.3.1
@@ -171,6 +183,24 @@ EOF
 RUN <<EOF
 curl -LsSf https://astral.sh/uv/install.sh | env UV_UNMANAGED_INSTALL="/usr/local/bin" sh
 uv --version
+EOF
+
+# JupyterLab, in its own venv under /opt/jupyterlab.
+# The venv uses --system-site-packages so the user site (~/.local, on the
+# persistent home volume) is active: `%pip install` in a notebook falls back
+# to a user install there and survives workspace restarts. --seed adds pip,
+# which the %pip magic needs.
+# renovate: datasource=pypi depName=jupyterlab
+ARG JUPYTERLAB_VERSION=4.6.6
+# renovate: datasource=pypi depName=ipykernel
+ARG IPYKERNEL_VERSION=7.4.0
+RUN <<EOF
+uv venv --seed --system-site-packages --python /usr/bin/python3 /opt/jupyterlab
+uv pip install --no-cache --python /opt/jupyterlab/bin/python \
+  "jupyterlab==${JUPYTERLAB_VERSION}" \
+  "ipykernel==${IPYKERNEL_VERSION}"
+ln -s /opt/jupyterlab/bin/jupyter /opt/jupyterlab/bin/jupyter-lab /usr/local/bin/
+jupyter-lab --version
 EOF
 
 # install sdkman globally
