@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.11](https://github.com/miracum/util-images/compare/cricketeerone-kafka-connect-v1.7.10...cricketeerone-kafka-connect-v1.7.11) (2026-12-02)
+
+
+### Chores & Updates
+
+* **deps:** update dependency org.mariadb.jdbc:mariadb-java-client to v4 ([#651](https://github.com/miracum/util-images/issues/651)) ([0dea465](https://github.com/miracum/util-images/commit/0dea465cdbb6acb43f5feebda4c169232352f417))
+
 ## [1.7.10](https://github.com/miracum/util-images/compare/cricketeerone-kafka-connect-v1.7.9...cricketeerone-kafka-connect-v1.7.10) (2026-11-21)
 
 
