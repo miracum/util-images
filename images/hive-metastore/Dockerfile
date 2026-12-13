@@ -1,10 +1,9 @@
 FROM docker.io/curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 AS downloader
 SHELL ["/bin/sh", "-eo", "pipefail", "-c"]
 WORKDIR /tmp/libs
-# the Delta Lake version should match the one used by Pathling (`pathling.deltaVersion` in <https://github.com/aehrc/pathling/blob/main/pom.xml>)
+# No Delta Lake jars needed: Spark's DeltaCatalog and Trino's delta_lake connector handle Delta on the client side,
+# the metastore only stores generic Spark data source table metadata.
 RUN <<EOF
-curl -fLsSO "https://repo1.maven.org/maven2/io/delta/delta-spark_2.13/4.0.0/delta-spark_2.13-4.0.0.jar"
-curl -fLsSO "https://repo1.maven.org/maven2/io/delta/delta-storage/4.0.0/delta-storage-4.0.0.jar"
 curl -fLsSO "https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.13/postgresql-42.7.13.jar"
 # hadoop-yarn-api and hadoop-yarn-common are stripped from the standalone-metastore base image, but the metastore's
 # HiveProtoEventsCleanerTask needs `org.apache.hadoop.yarn.util.SystemClock`. Without them, none of the "always"
