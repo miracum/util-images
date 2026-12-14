@@ -30,7 +30,7 @@ EOF
 
 # GitHub CLI
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.105.0
+ARG GH_VERSION=2.106.0
 ENV GH_URL=https://github.com/cli/cli/releases/download/v${GH_VERSION}/gh_${GH_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GH_URL" | tar xz --strip-components=2 -C /usr/local/bin "gh_${GH_VERSION}_linux_amd64/bin/gh"
@@ -39,7 +39,7 @@ EOF
 
 # GitLab CLI
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.131.0
+ARG GLAB_VERSION=1.133.0
 ENV GLAB_URL=https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GLAB_URL" | tar xz --strip-components=1 -C /usr/local/bin bin/glab
@@ -58,8 +58,8 @@ duckdb --version
 EOF
 
 # AWS CLI
-# renovate: datasource=github-tags depName=aws/aws-cli
-ARG AWS_CLI_VERSION=2.41.0
+# renovate: datasource=github-tags depName=aws/aws-cli extractVersion=^(?<version>.*)$
+ARG AWS_CLI_VERSION=2.42.6
 ENV AWS_CLI_URL=https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
 RUN <<EOF
 curl -fLSs "$AWS_CLI_URL" -o /tmp/awscliv2.zip
@@ -75,7 +75,7 @@ RUN kubectl version --client
 
 # kubectl oidc-login (kubelogin)
 # renovate: datasource=github-releases depName=int128/kubelogin
-ARG KUBELOGIN_VERSION=1.36.4
+ARG KUBELOGIN_VERSION=1.36.5
 ENV KUBELOGIN_URL=https://github.com/int128/kubelogin/releases/download/v${KUBELOGIN_VERSION}/kubelogin_linux_amd64.zip
 RUN <<EOF
 curl -fLSs "$KUBELOGIN_URL" -o /tmp/kubelogin.zip
@@ -87,7 +87,7 @@ EOF
 
 # Helm
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=4.3.1
+ARG HELM_VERSION=4.3.2
 ENV HELM_URL=https://get.helm.sh/helm-v"${HELM_VERSION}"-linux-amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$HELM_URL" | tar xz
@@ -118,7 +118,7 @@ EOF
 
 # cosign
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.4
+ARG COSIGN_VERSION=3.1.6
 ENV COSIGN_URL=https://github.com/sigstore/cosign/releases/download/v${COSIGN_VERSION}/cosign-linux-amd64
 RUN <<EOF
 curl -fLSsO "$COSIGN_URL"
@@ -150,7 +150,7 @@ EOF
 
 # Argo CLI
 # renovate: datasource=github-releases depName=argoproj/argo-workflows
-ARG ARGO_VERSION=4.1.6
+ARG ARGO_VERSION=4.1.7
 ENV ARGO_URL=https://github.com/argoproj/argo-workflows/releases/download/v${ARGO_VERSION}/argo-linux-amd64.gz
 RUN <<EOF
 curl -fLSs "$ARGO_URL" | gunzip > /usr/local/bin/argo
@@ -160,7 +160,7 @@ EOF
 
 # code-server
 # renovate: datasource=github-releases depName=coder/code-server
-ARG CODE_SERVER_VERSION=4.145.2
+ARG CODE_SERVER_VERSION=4.146.0
 ENV CODE_SERVER_URL=https://github.com/coder/code-server/releases/download/v${CODE_SERVER_VERSION}/code-server-${CODE_SERVER_VERSION}-linux-amd64.tar.gz
 RUN <<EOF
 mkdir -p /usr/local/lib/code-server
