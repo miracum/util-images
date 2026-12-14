@@ -3,7 +3,7 @@
   "images/apache-superset": "2.2.0",
   "images/cricketeerone-kafka-connect": "1.7.10",
   "images/strimzi-kafka-connect": "2.1.0",
-  "images/hive-metastore": "1.4.5",
+  "images/hive-metastore": "1.4.6",
   "images/dsf-bpe-full": "1.7.3",
   "images/semantic-release": "1.2.19",
   "images/omnigent-server": "1.1.5",
