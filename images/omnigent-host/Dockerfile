@@ -1,4 +1,4 @@
-FROM ghcr.io/omnigent-ai/omnigent-host:v0.23.0@sha256:78a05d1443fb01f5a67f8a3796427c851358386d220875a0a03533166c1ce78d
+FROM ghcr.io/omnigent-ai/omnigent-host:v0.25.0@sha256:97a6f2c8ad182bfa1b258f41664defba64d82a7f1b1a97a7f9e884bd497682ec
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 ENV SDKMAN_DIR="/usr/local/sdkman" \
     PATH="$PATH:/usr/local/sdkman/bin"
@@ -41,7 +41,7 @@ EOF
 
 # AWS CLI v2
 # renovate: datasource=github-tags depName=aws/aws-cli extractVersion=^(?<version>.*)$
-ARG AWS_CLI_VERSION=2.41.0
+ARG AWS_CLI_VERSION=2.42.6
 ENV AWS_CLI_URL=https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
 RUN <<EOF
 curl -fLSs "$AWS_CLI_URL" -o awscliv2.zip
@@ -57,7 +57,7 @@ RUN kubectl version --client
 
 # Helm
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=4.3.1
+ARG HELM_VERSION=4.3.2
 ENV HELM_URL=https://get.helm.sh/helm-v"${HELM_VERSION}"-linux-amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$HELM_URL" | tar xz
@@ -110,7 +110,7 @@ EOF
 
 # cosign
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.4
+ARG COSIGN_VERSION=3.1.6
 ENV COSIGN_URL=https://github.com/sigstore/cosign/releases/download/v${COSIGN_VERSION}/cosign-linux-amd64
 RUN <<EOF
 curl -fLSs "$COSIGN_URL" -o /usr/local/bin/cosign
@@ -131,7 +131,7 @@ EOF
 
 # Argo Workflows CLI
 # renovate: datasource=github-releases depName=argoproj/argo-workflows
-ARG ARGO_VERSION=4.1.6
+ARG ARGO_VERSION=4.1.7
 ENV ARGO_URL=https://github.com/argoproj/argo-workflows/releases/download/v${ARGO_VERSION}/argo-linux-amd64.gz
 RUN <<EOF
 curl -fLSs "$ARGO_URL" | gunzip > /usr/local/bin/argo
@@ -141,7 +141,7 @@ EOF
 
 # Argo CD CLI
 # renovate: datasource=github-releases depName=argoproj/argo-cd
-ARG ARGOCD_VERSION=3.6.2
+ARG ARGOCD_VERSION=3.6.3
 ENV ARGOCD_URL=https://github.com/argoproj/argo-cd/releases/download/v${ARGOCD_VERSION}/argocd-linux-amd64
 RUN <<EOF
 curl -fLSs "$ARGOCD_URL" -o /usr/local/bin/argocd
@@ -151,7 +151,7 @@ EOF
 
 # GitLab CLI
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.131.0
+ARG GLAB_VERSION=1.133.0
 ENV GLAB_URL=https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GLAB_URL" | tar xz bin/glab
@@ -163,7 +163,7 @@ gh --version
 EOF
 
 # uv
-COPY --from=ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /uvx /usr/local/bin/
 RUN uv --version
 
 # SDKMAN, installed globally, with Java 17, 21, and 25 pre-installed and 21 as the default. Owned by the upstream

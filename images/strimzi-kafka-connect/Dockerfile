@@ -1,4 +1,4 @@
-FROM quay.io/strimzi/kafka:1.3.1-kafka-4.2.0@sha256:c2b26f919ec8034e826b9862c5c07da774e8fe7f6827ac294dc09fb3d46caa64
+FROM quay.io/strimzi/kafka:1.3.1-kafka-4.2.0@sha256:72bd7c7a4d87f8288bac897490e070cee33dd9aa60aa1d13eadb4a4d9871c26a
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 
 ARG CONFLUENT_CONNECT_TRANSFORMS_VERSION=1.6.2
@@ -7,7 +7,7 @@ ARG CONFLUENT_KAFKA_CONNECT_JDBC_PLUGIN_VERSION=10.9.9
 # renovate: datasource=maven depName=com.oracle.database.jdbc:ojdbc11
 ARG ORACLE_OJDBC_VERSION=23.26.4.0.0
 # renovate: datasource=maven depName=com.microsoft.sqlserver:mssql-jdbc
-ARG MSSQL_JDBC_VERSION=13.6.2.jre11
+ARG MSSQL_JDBC_VERSION=13.6.3.jre11
 # renovate: datasource=maven depName=org.apache.kafka:connect-file
 ARG KAFKA_CONNECT_FILE_VERSION=4.4.0
 # renovate: datasource=github-releases depName=Aiven-Open/transforms-for-apache-kafka-connect

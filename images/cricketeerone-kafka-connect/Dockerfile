@@ -1,4 +1,4 @@
-FROM docker.io/cricketeerone/apache-kafka-connect:4.3.1-confluent-hub@sha256:49789e700523e5e0cc789d105b8137af48c44d6b4ca45e943e7026b8fa5cdf13
+FROM docker.io/cricketeerone/apache-kafka-connect:4.4.0-confluent-hub@sha256:04b3b8445254461b02f46353af6c42da3a4e244a0e871e586efa3eb82ea8f4de
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 
 ARG CONFLUENT_CONNECT_TRANSFORMS_VERSION=1.6.2
@@ -12,11 +12,11 @@ ARG MARIADB_JDBC_VERSION=4.0.0
 # renovate: datasource=maven depName=com.oracle.database.jdbc:ojdbc11
 ARG ORACLE_OJDBC_VERSION=23.26.4.0.0
 # renovate: datasource=maven depName=com.microsoft.sqlserver:mssql-jdbc
-ARG MSSQL_JDBC_VERSION=13.6.2.jre11
+ARG MSSQL_JDBC_VERSION=13.6.3.jre11
 # renovate: datasource=maven depName=io.trino:trino-jdbc
 ARG TRINO_JDBC_VERSION=484
 # renovate: datasource=maven depName=org.postgresql:postgresql
-ARG POSTGRESQL_VERSION=42.7.14
+ARG POSTGRESQL_VERSION=42.7.15
 
 WORKDIR /app/libs/
 
