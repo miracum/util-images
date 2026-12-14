@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.20](https://github.com/miracum/util-images/compare/semantic-release-v1.2.19...semantic-release-v1.2.20) (2026-12-14)
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+
 ## [1.2.19](https://github.com/miracum/util-images/compare/semantic-release-v1.2.18...semantic-release-v1.2.19) (2026-12-02)
 
 
