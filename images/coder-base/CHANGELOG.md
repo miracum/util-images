@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.0](https://github.com/miracum/util-images/compare/coder-base-v2.4.2...coder-base-v2.5.0) (2026-12-14)
+
+
+### Features
+
+* added oh-my-pi ([#664](https://github.com/miracum/util-images/issues/664)) ([387ac6a](https://github.com/miracum/util-images/commit/387ac6ac919bb25211342e8f9581884430258fc8))
+
 ## [2.4.2](https://github.com/miracum/util-images/compare/coder-base-v2.4.1...coder-base-v2.4.2) (2026-12-14)
 
 
