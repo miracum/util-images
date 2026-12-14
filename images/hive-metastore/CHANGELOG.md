@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.6](https://github.com/miracum/util-images/compare/hive-metastore-v1.4.5...hive-metastore-v1.4.6) (2026-12-14)
+
+
+### Bug Fixes
+
+* **hive-metastore:** remove unused Delta Lake jars ([#655](https://github.com/miracum/util-images/issues/655)) ([5ce4643](https://github.com/miracum/util-images/commit/5ce46435df3bacecef6b6ea409d847516f2d38b5))
+
 ## [1.4.5](https://github.com/miracum/util-images/compare/hive-metastore-v1.4.4...hive-metastore-v1.4.5) (2026-11-21)
 
 
