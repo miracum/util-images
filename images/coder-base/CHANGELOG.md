@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.4.2](https://github.com/miracum/util-images/compare/coder-base-v2.4.1...coder-base-v2.4.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @charmland/crush to v1 ([#653](https://github.com/miracum/util-images/issues/653)) ([7d06f00](https://github.com/miracum/util-images/commit/7d06f00f335b0cbdc46a61c63ef8324bfc0f92e7))
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+
 ## [2.4.1](https://github.com/miracum/util-images/compare/coder-base-v2.4.0...coder-base-v2.4.1) (2026-11-29)
 
 
