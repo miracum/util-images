@@ -179,6 +179,17 @@ pi --version
 opencode --version
 EOF
 
+# Oh My Pi (omp) coding agent. The npm package requires Bun, so use the
+# standalone release binary instead.
+# renovate: datasource=github-releases depName=can1357/oh-my-pi
+ARG OMP_VERSION=19.6.1
+ENV OMP_URL=https://github.com/can1357/oh-my-pi/releases/download/v${OMP_VERSION}/omp-linux-x64
+RUN <<EOF
+curl -fLSs "$OMP_URL" -o /usr/local/bin/omp
+chmod +x /usr/local/bin/omp
+omp --version
+EOF
+
 # install uv globally
 RUN <<EOF
 curl -LsSf https://astral.sh/uv/install.sh | env UV_UNMANAGED_INSTALL="/usr/local/bin" sh
