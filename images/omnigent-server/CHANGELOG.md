@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/miracum/util-images/compare/omnigent-server-v1.1.5...omnigent-server-v1.1.6) (2026-12-14)
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+
 ## [1.1.5](https://github.com/miracum/util-images/compare/omnigent-server-v1.1.4...omnigent-server-v1.1.5) (2026-11-27)
 
 
