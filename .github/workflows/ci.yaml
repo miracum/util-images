@@ -39,7 +39,7 @@ jobs:
           echo "${CHANGED_FILES_LIST}"
 
   build:
-    uses: miracum/.github/.github/workflows/standard-build.yaml@b1cdbae2ba7b6c3603b4f4f700a31053a84fb058 # v1.33.0
+    uses: miracum/.github/.github/workflows/standard-build.yaml@e8c5415311bc15d1e4110b2e23c71e336b121253 # v1.33.2
     needs:
       - get-changed-images
     permissions:
@@ -67,7 +67,7 @@ jobs:
       github-token: ${{ secrets.GITHUB_TOKEN }}
 
   lint:
-    uses: miracum/.github/.github/workflows/standard-lint.yaml@b1cdbae2ba7b6c3603b4f4f700a31053a84fb058 # v1.33.0
+    uses: miracum/.github/.github/workflows/standard-lint.yaml@e8c5415311bc15d1e4110b2e23c71e336b121253 # v1.33.2
     if: ${{ !contains(github.event.pull_request.labels.*.name, 'release-please') }}
     permissions:
       contents: read
