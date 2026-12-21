@@ -4,6 +4,11 @@
   "ignoreDeps": ["docker.io/apache/hive"],
   "packageRules": [
     {
+      "description": "Maven Central rate-limits Mend's shared IPs; use Google's mirror for lookups",
+      "matchDatasources": ["maven"],
+      "registryUrls": ["https://maven-central.storage-download.googleapis.com/maven2/"]
+    },
+    {
       "description": "omnigent-server and omnigent-host must always run the same upstream release",
       "matchDatasources": ["docker"],
       "matchPackageNames": [
