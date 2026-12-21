@@ -1,4 +1,4 @@
-FROM ghcr.io/omnigent-ai/omnigent-server:v0.25.0@sha256:708111db4aa56e542b69d553b3c9b8cc53c0482069e7c0ea7242c4e967bb75f5
+FROM ghcr.io/omnigent-ai/omnigent-server:v0.26.0@sha256:f45399ca380d9a91e41845672082a1edd7794073f248e00942c7afd5c70c437b
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 
 COPY requirements.txt /tmp/requirements.txt
