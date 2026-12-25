@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.7](https://github.com/miracum/util-images/compare/hive-metastore-v1.4.6...hive-metastore-v1.4.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#667](https://github.com/miracum/util-images/issues/667)) ([8a0af72](https://github.com/miracum/util-images/commit/8a0af7290d6b3f07bfcc045c7bdc65e525b514f2))
+
 ## [1.4.6](https://github.com/miracum/util-images/compare/hive-metastore-v1.4.5...hive-metastore-v1.4.6) (2026-12-14)
 
 
