@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.1](https://github.com/miracum/util-images/compare/apache-superset-v2.2.0...apache-superset-v2.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#667](https://github.com/miracum/util-images/issues/667)) ([8a0af72](https://github.com/miracum/util-images/commit/8a0af7290d6b3f07bfcc045c7bdc65e525b514f2))
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+
 ## [2.2.0](https://github.com/miracum/util-images/compare/apache-superset-v2.1.11...apache-superset-v2.2.0) (2026-12-11)
 
 
