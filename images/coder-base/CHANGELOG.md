@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.1](https://github.com/miracum/util-images/compare/coder-base-v2.5.0...coder-base-v2.5.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#667](https://github.com/miracum/util-images/issues/667)) ([8a0af72](https://github.com/miracum/util-images/commit/8a0af7290d6b3f07bfcc045c7bdc65e525b514f2))
+
 ## [2.5.0](https://github.com/miracum/util-images/compare/coder-base-v2.4.2...coder-base-v2.5.0) (2026-12-14)
 
 
