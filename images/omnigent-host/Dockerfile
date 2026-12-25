@@ -41,7 +41,7 @@ EOF
 
 # AWS CLI v2
 # renovate: datasource=github-tags depName=aws/aws-cli extractVersion=^(?<version>.*)$
-ARG AWS_CLI_VERSION=2.42.6
+ARG AWS_CLI_VERSION=2.43.7
 ENV AWS_CLI_URL=https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
 RUN <<EOF
 curl -fLSs "$AWS_CLI_URL" -o awscliv2.zip
@@ -57,7 +57,7 @@ RUN kubectl version --client
 
 # Helm
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=4.3.2
+ARG HELM_VERSION=4.3.3
 ENV HELM_URL=https://get.helm.sh/helm-v"${HELM_VERSION}"-linux-amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$HELM_URL" | tar xz
@@ -141,7 +141,7 @@ EOF
 
 # Argo CD CLI
 # renovate: datasource=github-releases depName=argoproj/argo-cd
-ARG ARGOCD_VERSION=3.6.3
+ARG ARGOCD_VERSION=3.6.6
 ENV ARGOCD_URL=https://github.com/argoproj/argo-cd/releases/download/v${ARGOCD_VERSION}/argocd-linux-amd64
 RUN <<EOF
 curl -fLSs "$ARGOCD_URL" -o /usr/local/bin/argocd
@@ -151,7 +151,7 @@ EOF
 
 # GitLab CLI
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.133.0
+ARG GLAB_VERSION=1.138.0
 ENV GLAB_URL=https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GLAB_URL" | tar xz bin/glab
@@ -163,7 +163,7 @@ gh --version
 EOF
 
 # uv
-COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /uvx /usr/local/bin/
 RUN uv --version
 
 # SDKMAN, installed globally, with Java 17, 21, and 25 pre-installed and 21 as the default. Owned by the upstream
