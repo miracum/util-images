@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.6](https://github.com/miracum/util-images/compare/omnigent-server-v1.1.5...omnigent-server-v1.1.6) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#667](https://github.com/miracum/util-images/issues/667)) ([8a0af72](https://github.com/miracum/util-images/commit/8a0af7290d6b3f07bfcc045c7bdc65e525b514f2))
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+* **deps:** update omnigent to v0.26.0 ([#666](https://github.com/miracum/util-images/issues/666)) ([4fd2138](https://github.com/miracum/util-images/commit/4fd213854834f78d64c8a8a7c341d65f75f1f86a))
+* **deps:** update omnigent to v0.27.0 ([#671](https://github.com/miracum/util-images/issues/671)) ([f9ef584](https://github.com/miracum/util-images/commit/f9ef584b5c115d2cd16318b17a90b65aea18fe4b))
+
 ## [1.1.5](https://github.com/miracum/util-images/compare/omnigent-server-v1.1.4...omnigent-server-v1.1.5) (2026-11-27)
 
 
