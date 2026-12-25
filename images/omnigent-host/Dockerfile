@@ -1,4 +1,4 @@
-FROM ghcr.io/omnigent-ai/omnigent-host:v0.26.0@sha256:33329cdf4c96c7173d0c7cfaa9b992528222814cd069c50fca48f29e93fd0e80
+FROM ghcr.io/omnigent-ai/omnigent-host:v0.27.0@sha256:78689ad1d98783c0125853a99b871ed81ad6ff678b84d097cdd1e48f56a2acb1
 SHELL ["/bin/bash", "-eo", "pipefail", "-c"]
 ENV SDKMAN_DIR="/usr/local/sdkman" \
     PATH="$PATH:/usr/local/sdkman/bin"
