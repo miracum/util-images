@@ -5,8 +5,8 @@
   "description": "AI coding agent CLIs bundled into the coder-base image",
   "license": "Apache-2.0",
   "dependencies": {
-    "@charmland/crush": "1.0.0",
-    "@earendil-works/pi-coding-agent": "1.10.0",
-    "@opencode/cli": "2.5.1"
+    "@charmland/crush": "1.1.0",
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@opencode/cli": "2.6.7"
   }
 }
