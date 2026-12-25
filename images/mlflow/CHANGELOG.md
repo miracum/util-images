@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.7](https://github.com/miracum/util-images/compare/mlflow-v1.1.6...mlflow-v1.1.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#667](https://github.com/miracum/util-images/issues/667)) ([8a0af72](https://github.com/miracum/util-images/commit/8a0af7290d6b3f07bfcc045c7bdc65e525b514f2))
+
 ## [1.1.6](https://github.com/miracum/util-images/compare/mlflow-v1.1.5...mlflow-v1.1.6) (2026-12-14)
 
 
