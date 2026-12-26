@@ -108,7 +108,7 @@ EOF
 
 # skaffold
 # renovate: datasource=github-releases depName=GoogleContainerTools/skaffold
-ARG SKAFFOLD_VERSION=2.25.0
+ARG SKAFFOLD_VERSION=2.26.0
 ENV SKAFFOLD_URL=https://github.com/GoogleContainerTools/skaffold/releases/download/v${SKAFFOLD_VERSION}/skaffold-linux-amd64
 RUN <<EOF
 curl -fLSs "$SKAFFOLD_URL" -o /usr/local/bin/skaffold
