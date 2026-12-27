@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/miracum/util-images/compare/strimzi-kafka-connect-v2.1.0...strimzi-kafka-connect-v2.1.1) (2026-12-25)
+
+
+### Chores & Updates
+
+* **deps:** bumped mlflow ([#657](https://github.com/miracum/util-images/issues/657)) ([1f133e5](https://github.com/miracum/util-images/commit/1f133e572a7ac866a7979e94162a459dd1f7c6e2))
+
 ## [2.1.0](https://github.com/miracum/util-images/compare/strimzi-kafka-connect-v2.0.7...strimzi-kafka-connect-v2.1.0) (2026-12-02)
 
 
