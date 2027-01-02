@@ -30,7 +30,7 @@ EOF
 
 # GitHub CLI
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.107.0
+ARG GH_VERSION=2.108.0
 ENV GH_URL=https://github.com/cli/cli/releases/download/v${GH_VERSION}/gh_${GH_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GH_URL" | tar xz --strip-components=2 -C /usr/local/bin "gh_${GH_VERSION}_linux_amd64/bin/gh"
@@ -39,7 +39,7 @@ EOF
 
 # GitLab CLI
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.138.0
+ARG GLAB_VERSION=1.140.0
 ENV GLAB_URL=https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GLAB_URL" | tar xz --strip-components=1 -C /usr/local/bin bin/glab
@@ -59,7 +59,7 @@ EOF
 
 # AWS CLI
 # renovate: datasource=github-tags depName=aws/aws-cli extractVersion=^(?<version>.*)$
-ARG AWS_CLI_VERSION=2.43.7
+ARG AWS_CLI_VERSION=2.44.5
 ENV AWS_CLI_URL=https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
 RUN <<EOF
 curl -fLSs "$AWS_CLI_URL" -o /tmp/awscliv2.zip
@@ -108,7 +108,7 @@ EOF
 
 # skaffold
 # renovate: datasource=github-releases depName=GoogleContainerTools/skaffold
-ARG SKAFFOLD_VERSION=2.25.0
+ARG SKAFFOLD_VERSION=2.26.0
 ENV SKAFFOLD_URL=https://github.com/GoogleContainerTools/skaffold/releases/download/v${SKAFFOLD_VERSION}/skaffold-linux-amd64
 RUN <<EOF
 curl -fLSs "$SKAFFOLD_URL" -o /usr/local/bin/skaffold
@@ -118,7 +118,7 @@ EOF
 
 # cosign
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.6
+ARG COSIGN_VERSION=3.1.7
 ENV COSIGN_URL=https://github.com/sigstore/cosign/releases/download/v${COSIGN_VERSION}/cosign-linux-amd64
 RUN <<EOF
 curl -fLSsO "$COSIGN_URL"
@@ -150,7 +150,7 @@ EOF
 
 # Argo CLI
 # renovate: datasource=github-releases depName=argoproj/argo-workflows
-ARG ARGO_VERSION=4.1.7
+ARG ARGO_VERSION=4.1.8
 ENV ARGO_URL=https://github.com/argoproj/argo-workflows/releases/download/v${ARGO_VERSION}/argo-linux-amd64.gz
 RUN <<EOF
 curl -fLSs "$ARGO_URL" | gunzip > /usr/local/bin/argo
@@ -160,7 +160,7 @@ EOF
 
 # code-server
 # renovate: datasource=github-releases depName=coder/code-server
-ARG CODE_SERVER_VERSION=4.150.0
+ARG CODE_SERVER_VERSION=4.151.0
 ENV CODE_SERVER_URL=https://github.com/coder/code-server/releases/download/v${CODE_SERVER_VERSION}/code-server-${CODE_SERVER_VERSION}-linux-amd64.tar.gz
 RUN <<EOF
 mkdir -p /usr/local/lib/code-server
@@ -182,7 +182,7 @@ EOF
 # Oh My Pi (omp) coding agent. The npm package requires Bun, so use the
 # standalone release binary instead.
 # renovate: datasource=github-releases depName=can1357/oh-my-pi
-ARG OMP_VERSION=19.6.1
+ARG OMP_VERSION=19.8.4
 ENV OMP_URL=https://github.com/can1357/oh-my-pi/releases/download/v${OMP_VERSION}/omp-linux-x64
 RUN <<EOF
 curl -fLSs "$OMP_URL" -o /usr/local/bin/omp
