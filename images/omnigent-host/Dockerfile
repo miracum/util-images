@@ -41,7 +41,7 @@ EOF
 
 # AWS CLI v2
 # renovate: datasource=github-tags depName=aws/aws-cli extractVersion=^(?<version>.*)$
-ARG AWS_CLI_VERSION=2.43.7
+ARG AWS_CLI_VERSION=2.44.5
 ENV AWS_CLI_URL=https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VERSION}.zip
 RUN <<EOF
 curl -fLSs "$AWS_CLI_URL" -o awscliv2.zip
@@ -80,7 +80,7 @@ EOF
 
 # yq
 # renovate: datasource=github-releases depName=mikefarah/yq
-ARG YQ_VERSION=4.54.3
+ARG YQ_VERSION=4.55.1
 ENV YQ_URL=https://github.com/mikefarah/yq/releases/download/v${YQ_VERSION}/yq_linux_amd64
 RUN <<EOF
 curl -fLSs "$YQ_URL" -o /usr/local/bin/yq
@@ -100,7 +100,7 @@ EOF
 
 # skaffold
 # renovate: datasource=github-releases depName=GoogleContainerTools/skaffold
-ARG SKAFFOLD_VERSION=2.25.0
+ARG SKAFFOLD_VERSION=2.26.0
 ENV SKAFFOLD_URL=https://github.com/GoogleContainerTools/skaffold/releases/download/v${SKAFFOLD_VERSION}/skaffold-linux-amd64
 RUN <<EOF
 curl -fLSs "$SKAFFOLD_URL" -o /usr/local/bin/skaffold
@@ -110,7 +110,7 @@ EOF
 
 # cosign
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.6
+ARG COSIGN_VERSION=3.1.7
 ENV COSIGN_URL=https://github.com/sigstore/cosign/releases/download/v${COSIGN_VERSION}/cosign-linux-amd64
 RUN <<EOF
 curl -fLSs "$COSIGN_URL" -o /usr/local/bin/cosign
@@ -131,7 +131,7 @@ EOF
 
 # Argo Workflows CLI
 # renovate: datasource=github-releases depName=argoproj/argo-workflows
-ARG ARGO_VERSION=4.1.7
+ARG ARGO_VERSION=4.1.8
 ENV ARGO_URL=https://github.com/argoproj/argo-workflows/releases/download/v${ARGO_VERSION}/argo-linux-amd64.gz
 RUN <<EOF
 curl -fLSs "$ARGO_URL" | gunzip > /usr/local/bin/argo
@@ -141,7 +141,7 @@ EOF
 
 # Argo CD CLI
 # renovate: datasource=github-releases depName=argoproj/argo-cd
-ARG ARGOCD_VERSION=3.6.6
+ARG ARGOCD_VERSION=3.6.7
 ENV ARGOCD_URL=https://github.com/argoproj/argo-cd/releases/download/v${ARGOCD_VERSION}/argocd-linux-amd64
 RUN <<EOF
 curl -fLSs "$ARGOCD_URL" -o /usr/local/bin/argocd
@@ -151,7 +151,7 @@ EOF
 
 # GitLab CLI
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ARG GLAB_VERSION=1.138.0
+ARG GLAB_VERSION=1.140.0
 ENV GLAB_URL=https://gitlab.com/gitlab-org/cli/-/releases/v${GLAB_VERSION}/downloads/glab_${GLAB_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -fLSs "$GLAB_URL" | tar xz bin/glab
